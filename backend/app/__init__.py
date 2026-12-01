@@ -1,0 +1,2 @@
+"""ScholarSure Backend Application Package."""
+
