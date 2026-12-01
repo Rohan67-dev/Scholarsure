@@ -1,0 +1,54 @@
+# Frontend / Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+
+# Environment files (never commit real secrets)
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Local uploaded documents & generated temporary files (never commit private docs)
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+tmp/
+temp/
+*.tmp
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
